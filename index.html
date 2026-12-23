@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Your Name</title>
+  <meta name="description" content="Personal portfolio showcasing web development, data science, and design projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" id="brand-initials">YN</span>
+        <span class="brand-name" id="brand-name">Your Name</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <a class="btn btn-sm btn-primary nav-cta" id="resume-link" href="#contact">Resume</a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status">Open to internships &amp; collaborations</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I’m <span class="accent-text" id="hero-name">Your Name</span>.<br />
+            <span id="hero-headline">Building clean web apps &amp; data projects.</span>
+          </h1>
+          <p class="hero-subtitle" id="hero-bio">
+            Student developer focused on turning ideas into fast, thoughtful web experiences and practical data tools.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+          <div class="hero-meta">
+            <span id="hero-location">Location</span>
+            <span aria-hidden="true">•</span>
+            <span id="hero-roll">Roll Number</span>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Profile snapshot">
+          <div class="avatar-badge" id="avatar-initials">YN</div>
+          <div class="card-role" id="card-role">Student • Web &amp; Data</div>
+          <p class="card-tagline" id="card-tagline">
+            Shipping static sites, visual brand builds, and full-stack apps.
+          </p>
+          <div class="stats-grid" id="hero-stats"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 / About</span>
+          <h2>A little about me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal" id="about-paragraphs"></div>
+          <div class="about-cards reveal" id="about-highlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 / Skills</span>
+          <h2>Tools &amp; technologies</h2>
+          <p class="section-desc">Things I use to design, build, analyze, and deploy projects.</p>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="eyebrow">03 / Projects</span>
+            <h2>Selected work</h2>
+            <p class="section-desc">Highlights across static sites, drag-and-drop design, and full-stack apps.</p>
+          </div>
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects"></div>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Journey -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 / Journey</span>
+          <h2>Education &amp; milestones</h2>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-wrap reveal">
+        <div>
+          <span class="eyebrow">05 / Contact</span>
+          <h2>Let’s build something together</h2>
+          <p class="section-desc">
+            Whether it’s a project collaboration, internship opportunity, or feedback on my work, feel free to reach out.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" id="email-mailto" href="mailto:you@example.com">Send Email</a>
+            <button class="btn btn-outline" id="copy-email-btn" type="button">Copy Email</button>
+          </div>
+          <div class="social-row" id="social-links"></div>
+        </div>
+
+        <form class="contact-card" id="contact-form">
+          <h3>Quick message</h3>
+          <p class="form-hint">Opens your default email client pre-filled with your message.</p>
+          <label>
+            Name
+            <input type="text" name="sender" required placeholder="Alex" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required placeholder="Hi! I saw your portfolio and wanted to connect..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Compose Email</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> <span id="footer-name">Your Name</span>. Built as a static site for Vercel.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="profile.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
